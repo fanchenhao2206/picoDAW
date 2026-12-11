@@ -58,7 +58,41 @@ Furthermore, you can try out the app yourself through the latest (hopefully stab
 
 ### ...and response 
 
-HELLO WORLD
+Craig Jin at Sun Dec 6, 2026 11:27
+
+Originality & personal contribution: 9/10
+Command of subject: 9/10
+Introduction: 5/5
+Literature review: 12/15
+Methodology: 13/15
+Results: 8/10
+Discussion & conclusion: 22/25
+Presentation & references: 7/10
+
+FINAL TOTAL: 85/100
+Comments
+
+This is a strong, distinctive and technically interesting project investigating the trade-off between audio fidelity and computational efficiency in a real-time browser-based synthesizer. I particularly appreciated the way you responded to the initial project feedback by making oscillator aliasing and digital filter behaviour central signal-processing investigations rather than concentrating exclusively on software development.
+
+The implementation of picoDAW using iPlug2, C++ and WebAssembly represents substantial effort. The integration of naive and band-limited oscillators, selectable digital filter architectures, envelopes and sequencing within a common real-time framework provides a useful platform for controlled DSP experiments.
+
+The report demonstrates very good understanding of oscillator aliasing, the Nyquist limit, PolyBLEP/PolyBLAMP corrections and digital filter structures. The mathematical explanations are relevant and well connected to the implementation. The distinction between existing iPlug2 components and your own additions is also appreciated.
+
+The quantitative comparison of oscillator aliasing is particularly useful. The reported 19.82 dB reduction in unwanted spectral energy using PolyBLEP provides direct evidence of the benefits of band-limited waveform generation. The browser-based computational measurements are also relevant, demonstrating that these improvements can be achieved with relatively little additional processing cost.
+
+However, the experimental evaluation could be considerably strengthened. The aliasing comparison is limited to one sawtooth pitch, whereas a systematic comparison across several pitches and waveform types would provide a more complete understanding of the algorithm's behaviour. In particular, the implemented square and triangle oscillators should also have been evaluated quantitatively.
+
+The computational performance results are encouraging, but the measurements were collected from single runs, without repeated trials or estimates of variability. Since the reported differences between algorithms are often only a few microseconds, further measurements would be needed to establish whether these differences are significant.
+
+The comparison between the biquad and ZDF filter structures is interesting, particularly the behaviour under extreme cutoff modulation. However, the stability investigation remains qualitative and relies on a recorded signal that has undergone amplitude limiting and audio compression. Monitoring the internal filter states and performing systematic parameter sweeps would provide stronger evidence about filter stability and the underlying causes of the observed behaviour.
+
+The literature review covers the main classical DSP methods but would benefit from more detailed comparison with contemporary audio synthesis approaches, including DDSP and neural audio generation. Some bibliographic details also need correction.
+
+The discussion is thoughtful and appropriately recognises the limitations of the experiments. I particularly appreciated your careful interpretation of the CPU measurements and your acknowledgement that the filter-stability results do not establish general stability guarantees.
+
+The video presentation should have included a description of the system and not just a demonstration. 
+
+Overall, this is a very good project demonstrating substantial implementation effort, strong DSP understanding and meaningful experimental investigation. The main area for improvement is the breadth and rigour of the experimental evaluation, particularly extending the aliasing measurements to additional frequencies and oscillator types, repeating the performance benchmarks, and quantitatively validating the filter behaviour.
 
 ## project feedback one
 
