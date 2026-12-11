@@ -1,12 +1,12 @@
 # picoDAW
 
-goto [HERE](https://fanchenhao2206.github.io/elec5305-project-550790019) for project site
+goto [HERE](https://fanchenhao2206.github.io/picoDAW) for project site
 
-goto [HERE](https://fanchenhao2206.github.io/elec5305-project-550790019/picoDAW/build-web-wasm/) to try out latest release
+goto [HERE](https://fanchenhao2206.github.io/picoDAW/picoDAW/build-web-wasm/) to try out latest release
 
-goto [HERE](https://github.com/fanchenhao2206/elec5305-project-550790019) to see repo and source code
+goto [HERE](https://github.com/fanchenhao2206/picoDAW) to see repo and source code
 
-goto [HERE](https://github.com/fanchenhao2206/elec5305-project-550790019/blob/master/Proposal/main.pdf) to read project proposal
+goto [HERE](https://github.com/fanchenhao2206/picoDAW/blob/master/Proposal/main.pdf) to read project proposal
 
 ## aim
 
@@ -24,7 +24,7 @@ the resulting folder at `picoDAW/build-web-wasm` contains the web application
 
 serve it via a http server of choice; a python3 `server.py` is provided in the same folder to host it locally
 
-the link to latest release provided [HERE](https://fanchenhao2206.github.io/elec5305-project-550790019/picoDAW/build-web-wasm/) 
+the link to latest release provided [HERE](https://fanchenhao2206.github.io/picoDAW/picoDAW/build-web-wasm/) 
 is deployed through github pages
 
 ## project feedback two
@@ -54,7 +54,7 @@ See below for a short video of the current picoDAW working in action.
 
 Watch the short video [HERE](https://www.youtube.com/watch?v=PCjW_U7Rkx0).
 
-Furthermore, you can try out the app yourself through the latest (hopefully stable) release [HERE](https://fanchenhao2206.github.io/elec5305-project-550790019/picoDAW/build-web-wasm/).
+Furthermore, you can try out the app yourself through the latest (hopefully stable) release [HERE](https://fanchenhao2206.github.io/picoDAW/picoDAW/build-web-wasm/).
 
 ### ...and response 
 
@@ -77,7 +77,7 @@ WebAudio. This is important because anyone should be able to play with and make 
 install and learn a comprehensive desktop-based music production application designed 
 for professionals and not the general public.
 
-(See proposal [HERE](https://github.com/fanchenhao2206/elec5305-project-550790019/blob/master/Proposal/main.pdf) for more detail...)
+(See proposal [HERE](https://github.com/fanchenhao2206/picoDAW/blob/master/Proposal/main.pdf) for more detail...)
 
 Of course, the ultimate deliverable will be a working prototype of picoDAW deployed onto the 
 provided GitHub project site. Given the complexity of a DAW however---even a stripped down 
